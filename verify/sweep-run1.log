@@ -1,0 +1,29 @@
+serving /home/hatch/workspace/defold/projects/fulcrum-fuel/dist/html5/Fulcrum Fuel on http://localhost:8931
+title: FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=
+unlocked: 12
+  bot on L1: FULCRUM|screen=play|level=1|phase=build|net=31|limit=6|cost=0|budget=40|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L1 First Crossing score=842/842 net=0/0 place=1200/1200 stars=3 mission=1
+  bot on L2: FULCRUM|screen=play|level=2|phase=launching|net=0|limit=6|cost=15|budget=42|score=840|used=2|missionok=1|place=2010|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=launch:start
+PASS L2 Jerry Run score=840/840 net=0/0 place=2010/2010 stars=3 mission=1
+  bot on L3: FULCRUM|screen=play|level=3|phase=launching|net=0|limit=5|cost=15|budget=45|score=840|used=2|missionok=1|place=10200|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=launch:start
+PASS L3 Wind Gap score=840/840 net=0/0 place=10200/10200 stars=3 mission=1
+  bot on L4: FULCRUM|screen=play|level=4|phase=build|net=32|limit=5|cost=0|budget=40|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L4 Rotten Plank score=828/828 net=0/0 place=3002/3002 stars=3 mission=1
+  bot on L5: FULCRUM|screen=play|level=5|phase=build|net=0|limit=5|cost=23|budget=48|score=824|used=2|missionok=1|place=90080|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:place
+PASS L5 West Bank score=824/824 net=0/0 place=90080/90080 stars=3 mission=1
+  bot on L6: FULCRUM|screen=play|level=6|phase=launching|net=1|limit=5|cost=42|budget=55|score=763|used=3|missionok=1|place=10302|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=launch:start
+PASS L6 Heavy Drum score=763/763 net=1/1 place=10302/10302 stars=3 mission=1
+  bot on L7: FULCRUM|screen=play|level=7|phase=build|net=0|limit=4|cost=24|budget=30|score=822|used=2|missionok=1|place=00120|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:place
+PASS L7 Tight Purse score=822/822 net=0/0 place=00120/00120 stars=3 mission=1
+  bot on L8: FULCRUM|screen=play|level=8|phase=build|net=48|limit=5|cost=0|budget=52|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L8 Blocked Beam score=773/773 net=-1/-1 place=1034/1034 stars=3 mission=1
+  bot on L9: FULCRUM|screen=play|level=9|phase=build|net=55|limit=4|cost=0|budget=55|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L9 Three Loads score=787/787 net=-1/-1 place=10203/10203 stars=3 mission=1
+  bot on L10: FULCRUM|screen=play|level=10|phase=build|net=-42|limit=4|cost=0|budget=50|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L10 East Wind score=787/787 net=0/0 place=08076/08076 stars=3 mission=1
+  bot on L11: FULCRUM|screen=play|level=11|phase=launching|net=1|limit=4|cost=42|budget=62|score=763|used=3|missionok=1|place=103200|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=launch:start
+PASS L11 Storm Deck score=763/763 net=1/1 place=103200/103200 stars=3 mission=1
+  bot on L12: FULCRUM|screen=play|level=12|phase=build|net=58|limit=3|cost=0|budget=54|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L12 Fulcrum Cup score=767/767 net=0/0 place=12400/12400 stars=3 mission=1
+
+SWEEP 12/12 PASS, errors=0

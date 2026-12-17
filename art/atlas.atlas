@@ -1,0 +1,66 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/card.png"
+}
+images {
+  image: "/art/cargo_drum.png"
+}
+images {
+  image: "/art/cargo_crate.png"
+}
+images {
+  image: "/art/cargo_sack.png"
+}
+images {
+  image: "/art/cargo_jerry.png"
+}
+images {
+  image: "/art/scrap_stone.png"
+}
+images {
+  image: "/art/scrap_iron.png"
+}
+images {
+  image: "/art/scrap_tyre.png"
+}
+images {
+  image: "/art/scrap_battery.png"
+}
+images {
+  image: "/art/scrap_sand.png"
+}
+images {
+  image: "/art/scrap_gear.png"
+}
+images {
+  image: "/art/deck.png"
+}
+images {
+  image: "/art/fulcrum.png"
+}
+images {
+  image: "/art/keeper.png"
+}
+images {
+  image: "/art/station.png"
+}
+images {
+  image: "/art/wind.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/check.png"
+}
+images {
+  image: "/art/particle.png"
+}

@@ -1,0 +1,344 @@
+{
+  "passed": 59,
+  "total": 59,
+  "results": [
+    {
+      "name": "page loads, title state reported",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg="
+    },
+    {
+      "name": "canvas non-blank (title distinct colors)",
+      "ok": true,
+      "detail": "distinct=345"
+    },
+    {
+      "name": "level defs parsed (12 levels, L1 bot matches generator)",
+      "ok": true,
+      "detail": "defs=12 L1 bot=842 place=1200"
+    },
+    {
+      "name": "GD SDK present (window.gdsdk object)",
+      "ok": true,
+      "detail": "{\"gdsdk\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefoldOnEvent\":\"function\"}"
+    },
+    {
+      "name": "GD_OPTIONS gameId is PLACEHOLDER",
+      "ok": true,
+      "detail": "gameId=PLACEHOLDER"
+    },
+    {
+      "name": "GD_DEFOLD.onEvent present",
+      "ok": true,
+      "detail": "{\"gdsdk\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefoldOnEvent\":\"function\"}"
+    },
+    {
+      "name": "SDK_READY in console logs",
+      "ok": true,
+      "detail": "logs=log: noMinijuegosSDK false | log: %c %c %c GameDistribution.com HTML5 SDK | Version: 1.43.63 %c %c %c background: #9854d8 background: #6c2ca7 color: #fff; background: #450f78; background: #6c2ca7 background: #9854d8 background: #ffffff | log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_READY, data: Object, source: core}"
+    },
+    {
+      "name": "HOW TO opens overlay",
+      "ok": true,
+      "detail": "FULCRUM|screen=howto|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:open"
+    },
+    {
+      "name": "GOT IT closes howto",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "PLAY starts L1 build (net +31, limit 6, cost 0, budget 40)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=31|limit=6|cost=0|budget=40|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "tap Boulder tray card selects it",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=31|limit=6|cost=0|budget=40|score=0|used=0|missionok=0|place=0000|selected=1|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=select:tray1"
+    },
+    {
+      "name": "tap slot -4 places Boulder (cost 6, net +15)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=15|limit=6|cost=6|budget=40|score=0|used=1|missionok=0|place=1000|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=place:slot-4"
+    },
+    {
+      "name": "tap cargo slot refused, placement unchanged",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=15|limit=6|cost=6|budget=40|score=0|used=1|missionok=0|place=1000|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=refuse:cargo"
+    },
+    {
+      "name": "tap pivot slot refused, placement unchanged",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=15|limit=6|cost=6|budget=40|score=0|used=1|missionok=0|place=1000|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=refuse:pivot"
+    },
+    {
+      "name": "tap placed Boulder removes it (net back to +31)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=31|limit=6|cost=0|budget=40|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=remove:slot-4"
+    },
+    {
+      "name": "Sandbag on slot -3 (cost 8, net +16)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=place:slot-3"
+    },
+    {
+      "name": "P pauses in play",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=1|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "P resumes in play",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "HUD sound button toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1"
+    },
+    {
+      "name": "HUD sound button toggles mute back",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "M key toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1 dbg=mute:toggle"
+    },
+    {
+      "name": "M key toggles mute back",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "R restarts level fresh (empty deck)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=31|limit=6|cost=0|budget=40|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "LAUNCH starts the swing",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=launching|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=launch:start"
+    },
+    {
+      "name": "under-balanced deck tips and loses L1 (net +16, limit 6)",
+      "ok": true,
+      "detail": "FULCRUM|screen=lose|level=1|phase=done|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "TRY AGAIN returns to build, placement kept (0200)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=16|limit=6|cost=8|budget=40|score=0|used=1|missionok=0|place=0200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "A toggles autoplay bot on",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=launching|net=0|limit=6|cost=14|budget=40|score=842|used=2|missionok=1|place=1200|selected=0|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=1|dbg=launch:start"
+    },
+    {
+      "name": "autoplay wins L1 exact bot score/net/place, mission, 3 stars",
+      "ok": true,
+      "detail": "FULCRUM|screen=win|level=1|phase=done|net=0|limit=6|cost=14|budget=40|score=842|used=2|missionok=1|place=1200|selected=0|stars=3|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "NEXT LEVEL starts L2",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=2|phase=build|net=36|limit=6|cost=0|budget=42|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "HUD MENU returns to title, L2 unlocked in save",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "LEVELS opens level select",
+      "ok": true,
+      "detail": "FULCRUM|screen=levels|level=0|phase=levels|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "level select picks unlocked L2",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=2|phase=build|net=36|limit=6|cost=0|budget=42|score=0|used=0|missionok=0|place=0000|selected=0|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "MENU from L2 back to title",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "U unlocks all 12 levels (QA aid)",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "L5 spot check starts (budget 48, net -44 with wind)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=5|phase=build|net=-44|limit=5|cost=0|budget=48|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "L12 starts (budget 54)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=12|phase=build|net=58|limit=3|cost=0|budget=54|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "welding four heaviest pieces costs 57 (over L12 budget 54)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=12|phase=build|net=14|limit=3|cost=57|budget=54|score=0|used=4|missionok=0|place=12407|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=place:slot2"
+    },
+    {
+      "name": "over-budget LAUNCH refused, still in build phase",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=12|phase=build|net=14|limit=3|cost=57|budget=54|score=0|used=4|missionok=0|place=12407|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=launch:refuse"
+    },
+    {
+      "name": "CLEAR DECK removes every piece (cost 0)",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=12|phase=build|net=58|limit=3|cost=0|budget=54|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=clear"
+    },
+    {
+      "name": "MENU from L12 back to title",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=clear"
+    },
+    {
+      "name": "ENDLESS starts wave 1",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=46|limit=3|cost=0|budget=40|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=clear"
+    },
+    {
+      "name": "autoplay wins endless wave 1 exact score 808",
+      "ok": true,
+      "detail": "FULCRUM|screen=win|level=1|phase=done|net=2|limit=3|cost=23|budget=40|score=808|used=2|missionok=1|place=12000|selected=0|stars=3|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "NEXT WAVE starts endless wave 2",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "P pauses in endless",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=1|muted=0|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "P resumes in endless",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=launch:win"
+    },
+    {
+      "name": "M toggles mute in endless",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=1|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "M toggles mute back in endless",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "MENU from endless back to title",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "ENDLESS new run wave 1, fails reset",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=46|limit=3|cost=0|budget=40|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "endless empty deck loses wave 1 (fails=1)",
+      "ok": true,
+      "detail": "FULCRUM|screen=lose|level=1|phase=done|net=46|limit=3|cost=0|budget=40|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=1|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 1 starts wave 2",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=1|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "endless empty deck loses wave 2 (fails=2)",
+      "ok": true,
+      "detail": "FULCRUM|screen=lose|level=1|phase=done|net=-57|limit=3|cost=0|budget=46|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=2|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 2 starts wave 3",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=42|limit=3|cost=0|budget=52|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=3|fails=2|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "endless empty deck loses wave 3 (fails=3)",
+      "ok": true,
+      "detail": "FULCRUM|screen=lose|level=1|phase=done|net=42|limit=3|cost=0|budget=52|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=3|fails=3|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "NEW RUN restarts endless at wave 1, fails reset",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=1|phase=build|net=46|limit=3|cost=0|budget=40|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "MENU from new run back to title",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=launch:lose"
+    },
+    {
+      "name": "Enter on title starts play",
+      "ok": true,
+      "detail": "FULCRUM|screen=play|level=12|phase=build|net=58|limit=3|cost=0|budget=54|score=0|used=0|missionok=0|place=00000|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "final MENU back to title",
+      "ok": true,
+      "detail": "FULCRUM|screen=title|level=0|phase=title|net=0|limit=0|cost=0|budget=0|score=0|used=0|missionok=0|place=|selected=0|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "no page/console errors beyond favicon + GD ad noise",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "logs": [
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "info: %cPrebid display: inline-block; color: #fff; background: #3b88c3; padding: 1px 4px; border-radius: 3px; INFO: Invoking pbjsidhb.addAdUnits [Array(4)]",
+    "info: %cPrebid display: inline-block; color: #fff; background: #3b88c3; padding: 1px 4px; border-radius: 3px; INFO: Invoking pbjsidhb.setConfig [Object]",
+    "log: %cPrebid display: inline-block; color: #fff; background: #3b88c3; padding: 1px 4px; border-radius: 3px; MESSAGE: Using custom price granularity",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError appnexus {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError smartadserver {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError improvedigital {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError pubmatic {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "IGNORED-REQFAIL(ad): https://ib.adnxs.com/ut/v3/prebid",
+    "IGNORED-REQFAIL(ad): https://prg.smartadserver.com/prebid/v1",
+    "IGNORED-REQFAIL(ad): https://hbopenbid.pubmatic.com/translator?source=prebid-client&gzip=1",
+    "IGNORED-REQFAIL(ad): https://mug.criteo.com/sid?cpp=V0rM5nxTNlZTaTNPN1dJV29JaXZPU1hqQWFzS3lYTDNYa2ZwT1pCdmVXQlh6VnNISGh4U0FJTllLbjhXSWxxOEVuYm5TSythQXdSSm5ZeWNPL1owR1VNb0VuKzlGQkRmY",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense frequencyCapped",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved.",
+    "warning: [GPT] PubAdsService.disableInitialLoad is deprecated, use googletag.setConfig({disableInitialLoad: ...}) instead.\nhttps://goo.gle/gpt-message#170",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense timeout",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved.",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense frequencyCapped",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved."
+  ]
+}
